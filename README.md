@@ -35,3 +35,8 @@ python main.py
 
 ## Author
 Student Management System Project
+## Application Screenshots
+
+### Login Window
+
+![Student Management System Login](screenshots/login.png)
