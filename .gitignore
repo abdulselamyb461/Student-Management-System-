@@ -1,0 +1,10 @@
+
+__pycache__/
+*.pyc
+students.db
+sms_settings.json
+main_backup.py
+tempCodeRunnerFile.py
+.venv/
+venv/
+.env
