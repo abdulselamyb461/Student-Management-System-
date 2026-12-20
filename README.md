@@ -40,3 +40,6 @@ Student Management System Project
 ### Login Window
 
 ![Student Management System Login](screenshots/login.png)
+ ### Dashboard
+
+![Student Management System Dashboard](screenshots/dashboard.png)
