@@ -47,3 +47,7 @@ Student Management System Project
 ### Add Student
 
 ![Add Student](screenshots/add_student.png)
+
+### Student Results
+
+![Student Results](screenshots/student_results.png)
