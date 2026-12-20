@@ -43,3 +43,7 @@ Student Management System Project
  ### Dashboard
 
 ![Student Management System Dashboard](screenshots/dashboard.png)
+
+### Add Student
+
+![Add Student](screenshots/add_student.png)
